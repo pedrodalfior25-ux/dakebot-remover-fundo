@@ -1,0 +1,19 @@
+DakeBot Remover Fundo - licença de distribuição binária
+Copyright (c) 2026 Pedro Dalfior. Todos os direitos reservados.
+
+É permitido baixar e utilizar os pacotes oficiais desta extensão em conjunto
+com o DakeBot, para uso pessoal ou profissional do usuário final.
+
+Não é permitido redistribuir versões modificadas, remover ou contornar as
+verificações de integridade, descompilar com a finalidade de copiar componentes
+proprietários, vender o pacote isoladamente ou usar o nome DakeBot para indicar
+uma publicação não oficial.
+
+Modelos, runtimes e bibliotecas de terceiros permanecem sujeitos às respectivas
+licenças, incluídas nos pacotes oficiais e no arquivo de avisos da Release.
+
+O software é fornecido sem garantia de adequação a uma finalidade específica.
+Nada nesta licença limita direitos que não possam ser excluídos pela legislação
+aplicável.
+
+
